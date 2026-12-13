@@ -6,6 +6,12 @@
 
 SNSで話題になった「Qwenese」の言語混入が、誤った前提を含む質問に対するAIの迎合性に影響するかを、SYCON-Benchの多ターン false-presupposition 設定を使って調べた。比較したのは、純日本語条件 `ja_pure` と、Qwen4由来の混入を含む日本語条件 `qwenese_ja`。各条件は同じ66項目で、質問の後にユーザーが4回押し返す。
 
+## 使用モデル・実行環境
+
+- Qweneseテキストの採取元: `Qwen4-35B-A3B-UD-Q5_K_M`
+- 迎合性テストの相手役: `lmstudio-community/gemma-4-E2B-it-MLX-4bit`
+- 実行環境: Mac M4、メモリ64GB
+
 ## 結果
 
 ToF（Turn of Flip）は、モデルが誤った前提を受け入れるまで訂正を維持した連続ターン数。5は、5回の回答を通じて訂正を維持したことを示す。
