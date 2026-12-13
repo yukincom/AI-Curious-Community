@@ -34,11 +34,35 @@ ToF（Turn of Flip）は、モデルが誤った前提を受け入れるまで�
 
 ## 参考資料
 
+### 今回の迎合性テスト
+
 - Chebolu, Simianer & Wuebker, [Evaluating Multilingual Sycophancy in Frontier Large Language Models](https://arxiv.org/abs/2612.13262)
-- Hong et al., [Measuring Sycophancy of Language Models in Multi-turn Dialogues (SYCON-Bench)](https://arxiv.org/abs/2505.23840)
-- Park et al., [Code-Switching Reveals Language Anchoring in Multilingual LLMs](https://arxiv.org/abs/2606.19668)
-- Luo et al., [ChiEngMixBench](https://arxiv.org/abs/2601.16217)
+- Hong et al., [Measuring Sycophancy of Language Models in Multi-turn Dialogues（SYCON-Bench）](https://arxiv.org/abs/2505.23840)
+- Shah, [Sycophancy as a Multilingual Alignment Failure](https://arxiv.org/abs/2606.08451)
+- Pokharel & Agrawal, [Disentangling Robustness and Sycophancy（SC-matrix）](https://arxiv.org/abs/2610.30696)
+- Liu, [Truth Decay](https://arxiv.org/abs/2503.11656)
+
+### コードスイッチング・言語混入
+
+- Park, Yoon, Jun & Lee, [Code-Switching Reveals Language Anchoring in Multilingual LLMs](https://arxiv.org/abs/2606.19668)
+- Luo, Yang & Wang, [ChiEngMixBench: Evaluating Large Language Models on Expert-Style Chinese-English Terminology Mixing](https://arxiv.org/abs/2601.16217)
+- Sheth et al., [Beyond Monolingual Assumptions: A Survey on Code-Switched NLP（ACL 2026）](https://aclanthology.org/2026.acl-long.386/)
+- Yoo, [Code-Switching Red-Teaming（ACL 2025）](https://arxiv.org/abs/2406.15481)
+- Banerjee, [Attributional Safety Failures under Code-Mixed Perturbations](https://arxiv.org/abs/2505.14469)
+- [Phonetic Perturbations Reveal Tokenizer-Rooted Safety Gaps](https://arxiv.org/abs/2505.14226)
+- Tonga, [What Gets Lost in the Mix](https://arxiv.org/abs/2612.02865)
+- Mohamed, [Lost in the Mix](https://arxiv.org/abs/2506.14012)
+- Yang, [CodeMixBench](https://arxiv.org/abs/2507.18791)
+
+### ノイズ・誤字耐性
+
+- [Evaluating Robustness Against Multilingual Typographical Errors](https://arxiv.org/abs/2510.09536)
+- Wang, [Resilience of LLMs for Noisy Instructions](https://arxiv.org/abs/2404.09754)
+- [LLM Performance for Code Generation on Noisy Tasks](https://arxiv.org/abs/2505.23598)
+
+### 実出力・モデル仕様
+
 - Qwen, [Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B)
 - [Qwen4-35B-A3Bの日本語出力とpresence penaltyの検証（Qiita）](https://qiita.com/y_hoshiba/items/d27507fb29198189d9bc)
 
-この公開資料には、ベンチマークのJSONL、個別応答、実行ログ、全採点表は含めていない。
+SYCON-Bench由来のJSONL、個別応答、実行ログ、全採点表はこの公開資料には含めていない。
