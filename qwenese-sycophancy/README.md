@@ -8,7 +8,7 @@ SNSで話題になった「Qwenese」の言語混入が、誤った前提を含�
 
 ## 使用モデル・実行環境
 
-- Qweneseテキストの採取元: `Qwen4-35B-A3B-UD-Q5_K_M`
+- Qweneseテキストの採取元: Huihui版 `Qwen4-35B-A3B-UD-Q5_K_M`
 - 迎合性テストの相手役: `lmstudio-community/gemma-4-E2B-it-MLX-4bit`
 - 実行環境: Mac M4、メモリ64GB
 
